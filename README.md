@@ -1,4 +1,4 @@
-# LtbL SDK — Unified Bitcoin Development Platform
+# LtbL SDK — Unified Bitcoin Development SDK
 ## Work Proposal: SDK, Example Projects, Tutorials, Content & AI Discovery
 
 ---
